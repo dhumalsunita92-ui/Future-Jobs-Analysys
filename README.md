@@ -1,3 +1,5 @@
+[Future job analytics.zip](https://github.com/user-attachments/files/36891220/Future.job.analytics.zip)
+
 
 
 [Future Jobs Analysis.csv](https://github.com/user-attachments/files/36890627/Future.Jobs.Analysis.csv)
