@@ -1,6 +1,9 @@
 
+
 [Future Jobs Analysis.csv](https://github.com/user-attachments/files/36890627/Future.Jobs.Analysis.csv)
 [Future Jobs Analysys.ipynb](https://github.com/user-attachments/files/36890625/Future.Jobs.Analysys.ipynb)<img width="670" height="320" alt="Screenshot 2026-12-27 180625" src="https://github.com/user-attachments/assets/508daf38-16ca-4f56-a7e9-1d313c2f486c" />
+<img width="673" height="391" alt="Screenshot 2026-12-27 180740" src="https://github.com/user-attachments/assets/4eefab1e-fb0e-4c43-8bb1-7e55e5b2b124" /><img width="634" height="382" alt="Screenshot 2026-12-27 180854" src="https://github.com/user-attachments/assets/13ddf22a-1121-4b2d-be3b-5766038d8805" />
+
 <img width="673" height="361" alt="Screenshot 2026-12-27 180524" src="https://github.com/user-attachments/assets/f7a8aa5e-9068-45d6-9b0b-7ac3d9059722" />
 <img width="670" height="329" alt="Screenshot 2026-12-27 180420" src="https://github.com/user-attachments/assets/945720db-799f-4b56-b68d-df7f98d673fa" />
 <img width="668" height="352" alt="Screenshot 2026-12-27 180351" src="https://github.com/user-attachments/assets/ff11eb15-5cdf-458a-8130-a0892bc989c8" />
