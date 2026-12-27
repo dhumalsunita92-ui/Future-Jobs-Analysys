@@ -1,7 +1,13 @@
-[Future Job Analysys.zip](https://github.com/user-attachments/files/35785692/Future.Job.Analysys.zip)
 
-[Future Jobs Analysis.csv](https://github.com/user-attachments/files/35785666/Future.Jobs.Analysis.csv)
-[Future Jobs Analysys.ipynb](https://github.com/user-attachments/files/35785659/Future.Jobs.Analysys.ipynb)
+[Future Jobs Analysis.csv](https://github.com/user-attachments/files/36890627/Future.Jobs.Analysis.csv)
+[Future Jobs Analysys.ipynb](https://github.com/user-attachments/files/36890625/Future.Jobs.Analysys.ipynb)<img width="670" height="320" alt="Screenshot 2026-12-27 180625" src="https://github.com/user-attachments/assets/508daf38-16ca-4f56-a7e9-1d313c2f486c" />
+<img width="673" height="361" alt="Screenshot 2026-12-27 180524" src="https://github.com/user-attachments/assets/f7a8aa5e-9068-45d6-9b0b-7ac3d9059722" />
+<img width="670" height="329" alt="Screenshot 2026-12-27 180420" src="https://github.com/user-attachments/assets/945720db-799f-4b56-b68d-df7f98d673fa" />
+<img width="668" height="352" alt="Screenshot 2026-12-27 180351" src="https://github.com/user-attachments/assets/ff11eb15-5cdf-458a-8130-a0892bc989c8" />
+<img width="667" height="362" alt="Screenshot 2026-12-27 180315" src="https://github.com/user-attachments/assets/f8317d94-8956-4386-a159-3938b70b5caf" />
+<img width="671" height="385" alt="Screenshot 2026-12-27 180238" src="https://github.com/user-attachments/assets/80775b17-2c33-48c4-a935-3cab324cead6" />
+<img width="670" height="344" alt="Screenshot 2026-12-27 180200" src="https://github.com/user-attachments/assets/1c93063c-299c-4c58-9656-400a99a0f470" />
+<img width="662" height="341" alt="Screenshot 2026-12-27 180108" src="https://github.com/user-attachments/assets/ffc73709-9094-4026-b172-d6e058cbb2d2" />
 
 Future-Jobs-Analysys
 Future job analysis :
